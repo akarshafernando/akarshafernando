@@ -14,7 +14,7 @@ Three specialist agents work together to explore where rides cluster and estimat
 
 I paired a React dashboard with a Spring Boot REST API to manage employee shifts and track attendance.
 
-[Frontend](https://github.com/akarshafernando/inShift-Frontend) · [Backend](https://github.com/akarshafernando/inShift-Backend)
+[InShift frontend](https://github.com/akarshafernando/inShift-Frontend) · [InShift backend](https://github.com/akarshafernando/inShift-Backend)
 
 `React` `Vite` `Java` `Spring Boot`
 
