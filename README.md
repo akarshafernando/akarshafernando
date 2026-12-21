@@ -1,4 +1,4 @@
-![Welcome to @akarshafernando · Full Stack, Agentic AI, and Machine Learning](./banner.png)
+![Welcome to @akarshafernando · Full Stack, Agentic AI, and Machine Learning](./full-stack-agentic-ai-ml.png)
 
 I’m a **full-stack developer** working with **agentic AI** and **machine learning**. I build web apps with React and Spring Boot, connect AI agents to tools and databases, and train models in Python.
 
